@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otishma O'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <div id="score">Ball: <span id="scoreValue">0</span></div>
+            <div id="health">❤️ <span id="healthValue">3</span></div>
+            <div id="level">Daraja: <span id="levelValue">1</span></div>
+            <div id="ammo">🔫 <span id="ammoValue">30</span></div>
+        </div>
+        <div id="crosshair"></div>
+        <div id="overlay" class="hidden">
+            <div id="overlay-content">
+                <h1 id="overlay-title">O'YIN TUGADI</h1>
+                <p id="overlay-score"></p>
+                <button id="restartBtn">Qayta boshlash</button>
+            </div>
+        </div>
+        <div id="start-screen">
+            <div id="start-content">
+                <h1>🔫 OTISHMA</h1>
+                <p>Dushmanlarga o't oching!</p>
+                <div class="controls-info">
+                    <p>🖱️ Sichqoncha - nishon olish</p>
+                    <p>🖱️ Chap tugma - otish</p>
+                    <p>R - o'q to'ldirish</p>
+                    <p>WASD - harakat</p>
+                </div>
+                <button id="startBtn">O'YINNI BOSHLASH</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
